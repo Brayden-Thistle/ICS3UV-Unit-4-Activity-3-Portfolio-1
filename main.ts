@@ -7,7 +7,7 @@
 
 //variables
 const FriendAmount = 10;
-let Friends: string[] = new Array(FriendAmount);
+const Friends: string[] = new Array(FriendAmount);
 
 //tells the user what they're doing
 console.log("Name 10 of your best friends in order of length of friendship starting from oldest to newest friend.");
